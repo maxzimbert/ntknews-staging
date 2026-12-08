@@ -1,0 +1,1006 @@
+{
+ "assembled_at": "2026-12-08T10:06:27.930098+00:00",
+ "slot_plan": "A",
+ "displacement": "MANUAL",
+ "daytype": "weekday",
+ "target_size": [
+  8,
+  10
+ ],
+ "actual_size": 31,
+ "lint_failures": [
+  "under 3 fully self-contained items",
+  "no item answers 'what do I do with this'"
+ ],
+ "slots_unfilled": [
+  "Money & me"
+ ],
+ "stories": [
+  {
+   "slot": "unavoidable",
+   "slot_label": "Unavoidable",
+   "key": "57c5480536769d8c",
+   "title": "Trump threatens Europe troop pullout and Ukraine aid cuts if government shuts down",
+   "beat": "national",
+   "publisher_count": 7,
+   "publishers": [
+    "BBC",
+    "Politico Congress",
+    "CNBC",
+    "Deutsche Welle",
+    "Fox News",
+    "France 24",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//bbc.co.uk/news/articles/cmn503dlkgezo?at_campaign=rss&at_medium=RSS",
+    "//cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+    "//dailymail.com/news/article-16353163/Trump-says-scrap-aid-Ukraine-pull-US-troops-Europe-Democrats-trigger-government-shutdown-budget-row.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss",
+    "//foxnews.com/opinion/democrat-shutdown-chaos-coming-troops-left-without-paycheck",
+    "//france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+    "//politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 4,
+    "actionability": 2,
+    "conversational_currency": 4
+   },
+   "politician_led": true,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "Trump threatens to cut Ukraine military aid and pull US troops overseas if Congress fails to avert a government shutdown.",
+    "Thune leads Senate megadeal talks while House Republicans push a stripped-down stopgap bill before the Friday shutdown deadline.",
+    "Pentagon is preparing to pull troops from Europe and halt Ukraine aid; deadline is 11 December.",
+    "Troop threat extends to Asia; Zelensky not invited to next week's US G20 and hosts a civil defence summit in Finland."
+   ],
+   "line": "Trump threatens to pull troops from Europe and cut Ukraine aid if Congress lets the government shut down.",
+   "assembly_score": 13.86
+  },
+  {
+   "slot": "body_mind",
+   "slot_label": "Body & mind",
+   "key": "d6daf24644b1e946",
+   "title": "Austin startup Aalo Atomics plans to mass-produce small nuclear plants",
+   "beat": "science",
+   "publisher_count": 1,
+   "publishers": [
+    "NPR"
+   ],
+   "urls": [
+    "//npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 4,
+    "actionability": 2,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "Austin-based Aalo Atomics plans to mass-produce nuclear power plants, hoping to begin within a few years."
+   ],
+   "line": "Austin startup Aalo Atomics aims to mass-produce small factory-built nuclear plants within years, as federal rules for small reactors are being loosened.",
+   "assembly_score": 5.8
+  },
+  {
+   "slot": "work_machines",
+   "slot_label": "Work & machines",
+   "key": "21923bc1cc85a8ab",
+   "title": "White House asks companies to share cyber threat data as info-sharing law nears lapse",
+   "beat": "tech",
+   "publisher_count": 1,
+   "publishers": [
+    "Semafor"
+   ],
+   "urls": [
+    "//semafor.com/article/12/08/2026/white-house-urges-private-sector-to-share-cyber-info"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 3,
+    "actionability": 2,
+    "conversational_currency": 2
+   },
+   "politician_led": true,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "White House memo directs federal agencies to encourage private-sector cybersecurity information-sharing with the government."
+   ],
+   "line": "The White House asked companies in critical sectors to share cyber threat data, a stopgap if Congress lets the 2015 info-sharing law lapse.",
+   "assembly_score": 4.93
+  },
+  {
+   "slot": "group_chat",
+   "slot_label": "The group chat",
+   "key": "e21d0eb3edb5926b",
+   "title": "York Tech builds life sciences training ahead of Octapharma's 1,500 Rock Hill jobs",
+   "beat": "education",
+   "publisher_count": 1,
+   "publishers": [
+    "Post and Courier"
+   ],
+   "urls": [
+    "//postandcourier.com/york-county/news/york-tech-octapharma-partnership/article_177d8f09-0a55-447c-991a-f279a30432f4.html"
+   ],
+   "scores": {
+    "emotional_load": 1,
+    "explainability": 4,
+    "actionability": 3,
+    "conversational_currency": 2
+   },
+   "politician_led": false,
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Octapharma's planned 1,500-job Rock Hill plant needs life sciences workers, and York Tech is building training programs to supply them.",
+   "assembly_score": 4.1
+  },
+  {
+   "slot": "elsewhere",
+   "slot_label": "Elsewhere, but here",
+   "key": "689fa8c58f1523cd",
+   "title": "Navy reports 14 suicides among carrier crews since Iran war began",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "CNBC",
+    "Daily Beast"
+   ],
+   "urls": [
+    "//cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+    "//cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+    "//thedailybeast.com/staggering-leak-reveals-trumps-secret-military-mess-in-iran"
+   ],
+   "scores": {
+    "emotional_load": 5,
+    "explainability": 3,
+    "actionability": 2,
+    "conversational_currency": 4
+   },
+   "politician_led": false,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "CENTCOM chief Adm. Brad Cooper ordered staff to list outcomes Trump would deem a victory; no clear exit plan, war in 10th month.",
+    "Navy reports 14 suicides among carrier-deployed service members since the Iran war began, exceeding deaths from enemy fire.",
+    "SpiceJet's auditor quit and flights were grounded; airline plans to raise 55 billion rupees ($593 million)."
+   ],
+   "line": "The U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since the Iran war began.",
+   "assembly_score": 9.31
+  },
+  {
+   "slot": "close",
+   "slot_label": "The close",
+   "key": "91a875e44a68a5d3",
+   "title": "Supreme Court weighs Arizona's proof-of-citizenship rule and voter roll purges",
+   "beat": "national",
+   "publisher_count": 3,
+   "publishers": [
+    "NPR",
+    "ABC News",
+    "Fox News"
+   ],
+   "urls": [
+    "//abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839",
+    "//foxnews.com/politics/supreme-court-showdown-upend-states-ability-prevent-noncitizen-voting-expert-warns",
+    "//npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 4,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "Supreme Court is hearing an Arizona case testing states' power over mass voter roll purges and documentary proof-of-citizenship requirements for federal elections.",
+    "Case named RNC v. Mi Familia Vota; also involves the 90-day quiet period for removing suspected noncitizens; expert warns of impact."
+   ],
+   "line": "The Supreme Court hears Arizona's challenge to proof-of-citizenship voter registration rules and pre-election voter roll purges.",
+   "assembly_score": 8.85
+  },
+  {
+   "slot": "flex",
+   "slot_label": "Flex",
+   "key": "2c6fe732c23521a4",
+   "title": "AfD falls short in first vote for Saxony-Anhalt premiership",
+   "beat": "international",
+   "publisher_count": 5,
+   "publishers": [
+    "BBC",
+    "The Guardian",
+    "Deutsche Welle",
+    "France 24",
+    "ANSA"
+   ],
+   "urls": [
+    "//ansa.it/sito/notizie/mondo/2026/12/08/sassonia-anhalt-manca-la-maggioranza-per-siegmund-alla-prima-votazione_6dfb68cd-5fb2-4b2f-b87e-51e1f3cb0864.html",
+    "//bbc.co.uk/news/articles/cj5y177legd0o?at_campaign=rss&at_medium=RSS",
+    "//dw.com/en/saxony-anhalt-afd-fails-in-first-round-bid-for-state-premiership/live-80147209?maca=en-rss-en-all-1573-xml-mrss",
+    "//france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+    "//theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 4,
+    "actionability": 1,
+    "conversational_currency": 3
+   },
+   "politician_led": true,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "AfD's Siegmund won 41 votes in the first round, one short of the 42 needed; a second round follows.",
+    "Protests outside Magdeburg parliament; a Die Linke MP shouted through a loudspeaker inside the chamber, and it was confiscated."
+   ],
+   "line": "The far-right AfD is close to governing Saxony-Anhalt, a state where it would be the first far-right government since WWII.",
+   "assembly_score": 8.61
+  },
+  {
+   "slot": "flex",
+   "slot_label": "Flex",
+   "key": "ce032f614b993e16",
+   "title": "Ukraine excluded from G20 Miami summit as Trump positions himself as mediator",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "Deutsche Welle",
+    "Semafor"
+   ],
+   "urls": [
+    "//dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-xml-mrss",
+    "//semafor.com/article/12/08/2026/ukraines-g20-absence-draws-attention-to-trumps-mediator-status"
+   ],
+   "scores": {
+    "emotional_load": 4,
+    "explainability": 3,
+    "actionability": 2,
+    "conversational_currency": 3
+   },
+   "politician_led": true,
+   "ledger_class": "DEVELOPMENT",
+   "new_facts": [
+    "Ukraine was not invited to the G20; Zelenskyy publicly criticized the decision, putting Trump's mediator role under scrutiny.",
+    "Zelenskyy, speaking in London, said US pressure on Russia can stop the war and that Russia is at its weakest in years."
+   ],
+   "line": "Ukraine was left off the G20 summit guest list in Miami while Russia, a member, attends, as Trump casts himself as mediator.",
+   "assembly_score": 7.58
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "5d41b9b99f4b3513",
+   "title": "AI chatbot gave BBC reporters bomb-building instructions; BBC licence fee support polled low",
+   "beat": "tech",
+   "publisher_count": 2,
+   "publishers": [
+    "BBC",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//bbc.co.uk/news/articles/ck20v51z3zlzo?at_campaign=rss&at_medium=RSS",
+    "//dailymail.com/news/article-16352849/Only-one-five-BBC-tax-terrestrial-TV.html?ito=1490&ns_campaign=1490&ns_mchannel=rss"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 2,
+    "actionability": 1,
+    "conversational_currency": 2
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": 1.555
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "ffc050f347499e2c",
+   "title": "Wayne Rooney wins I'm A Celebrity, beating Chloe Burrows",
+   "beat": "culture",
+   "publisher_count": 2,
+   "publishers": [
+    "BBC",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_campaign=rss&at_medium=RSS",
+    "//dailymail.com/sport/football/article-16338839/Wayne-Rooney-Rehabilitation-Celebrity.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//dailymail.com/tvshowbiz/article-16352299/Im-Celebritys-X-finishes-place.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//dailymail.com/tvshowbiz/article-16353117/Im-Celeb-viewers-absolutely-howling-Chloe-Burrows-reaction-live-blunder-gushes-Im-happy-Im-second-winner-announced.html?ito=1490&ns_campaign=1490&ns_mchannel=rss"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 5,
+    "actionability": 1,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Wayne Rooney won I'm A Celebrity, with coverage tying the win to his public recovery from a difficult period.",
+   "assembly_score": 1.11
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "aa2d2d71e25a3ff1",
+   "title": "Mother of Henry Nowak's killer detained by Home Office after early release",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "BBC",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_campaign=rss&at_medium=RSS",
+    "//dailymail.com/news/article-16353161/Mother-Henry-Nowaks-killer-released-early-prison-today-serving-just-one-year-three-year-sentence-hiding-sons-murder-weapon.html?ito=1490&ns_campaign=1490&ns_mchannel=rss"
+   ],
+   "scores": {
+    "emotional_load": 4,
+    "explainability": 3,
+    "actionability": 1,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "The mother of Henry Nowak's killer has been detained under immigration powers after her early release from prison.",
+   "assembly_score": 1.105
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "cd1bc9c36714c207",
+   "title": "Aston Villa and PSG set for Champions League rematch",
+   "beat": "other",
+   "publisher_count": 2,
+   "publishers": [
+    "France 24",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//dailymail.com/sport/football/article-16351905/aston-villa-psg-sawiris-mbaye-emery.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch"
+   ],
+   "scores": {
+    "emotional_load": 1,
+    "explainability": 4,
+    "actionability": 1,
+    "conversational_currency": 2
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Aston Villa and Paris Saint-Germain meet again in a Champions League rematch, with Villa coverage focused on team news and tactics.",
+   "assembly_score": 1.01
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "7776b9a27a7f93ae",
+   "title": "Two years after Assad's fall, Damascus locals work to restore a bombed-out stadium",
+   "beat": "culture",
+   "publisher_count": 3,
+   "publishers": [
+    "BBC",
+    "The Guardian",
+    "France 24"
+   ],
+   "urls": [
+    "//bbc.co.uk/news/articles/c6kgremdd4rdo?at_campaign=rss&at_medium=RSS",
+    "//france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+    "//theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 1,
+    "conversational_currency": 2
+   },
+   "politician_led": false,
+   "progress_coded": true,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Syrians are working to rebuild Damascus's Abbasiyyin Stadium, once a sports hub, now damaged after years of war.",
+   "assembly_score": 0.97
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "206c34e6b0c9e051",
+   "title": "Coupon codes and a \"today in history\" list, nothing new",
+   "beat": "other",
+   "publisher_count": 3,
+   "publishers": [
+    "Post and Courier",
+    "Fox News",
+    "Wired"
+   ],
+   "urls": [
+    "//foxnews.com/outkick-betting/chalkboard-bonus-code",
+    "//postandcourier.com/to-edit/today-in-history-december-8-copy/article_a562dc94-9ac1-4783-9662-d4fa2359cc0f.html",
+    "//wired.com/story/att-promo-code",
+    "//wired.com/story/chewy-promo-code",
+    "//wired.com/story/dell-coupon-code",
+    "//wired.com/story/doordash-promo-code",
+    "//wired.com/story/dyson-cordless-vacuum-promo-code",
+    "//wired.com/story/home-depot-promo-code",
+    "//wired.com/story/lg-promo-code",
+    "//wired.com/story/newegg-promo-code",
+    "//wired.com/story/nike-promo-code",
+    "//wired.com/story/nordvpn-coupon",
+    "//wired.com/story/paramount-plus-coupon-code",
+    "//wired.com/story/peacock-promo-code",
+    "//wired.com/story/squarespace-promo-code",
+    "//wired.com/story/ulta-coupon",
+    "//wired.com/story/wayfair-promo-code"
+   ],
+   "scores": {
+    "emotional_load": 1,
+    "explainability": 2,
+    "actionability": 1,
+    "conversational_currency": 1
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": 0.95
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "caab62aaeb7a18be",
+   "title": "Republican senators and a former Commerce chief turn on Lutnick over China policy",
+   "beat": "business",
+   "publisher_count": 2,
+   "publishers": [
+    "New York Times",
+    "Memeorandum"
+   ],
+   "urls": [
+    "//memeorandum.com/261208/p5",
+    "//nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html"
+   ],
+   "scores": {
+    "emotional_load": 2,
+    "explainability": 4,
+    "actionability": 2,
+    "conversational_currency": 3
+   },
+   "politician_led": true,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Commerce Secretary Howard Lutnick faces criticism from a former Commerce head and Republican senators over his handling of trade with China.",
+   "assembly_score": 0.77
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "cb953827548758f6",
+   "title": "Eisenkot forms new coalition as settler attacks on Palestinians continue",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "New York Times",
+    "Al Jazeera"
+   ],
+   "urls": [
+    "//aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+    "//nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html"
+   ],
+   "scores": {
+    "emotional_load": 4,
+    "explainability": 2,
+    "actionability": 1,
+    "conversational_currency": 3
+   },
+   "politician_led": true,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Israeli opposition leader Eisenkot has announced a new coalition as settler attacks on Palestinians continue in the West Bank.",
+   "assembly_score": 0.76
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "5cf314ed96911021",
+   "title": "Schumer is retiring. Will he work with Trump or surrender to the far Left?",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "Fox News",
+    "Memeorandum"
+   ],
+   "urls": [
+    "//foxnews.com/opinion/schumer-retiring-work-trump-surrender-far-left",
+    "//memeorandum.com/261208/p2"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": 0.71
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "e4f23d945d26fcc1",
+   "title": "Fury and Joshua fight in Cardiff as ringside ticket prices drop days out",
+   "beat": "culture",
+   "publisher_count": 2,
+   "publishers": [
+    "The Guardian",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//dailymail.com/sport/boxing/article-16352265/ANTHONY-JOSHUA-INTERVIEW-mum-joined-training-camp-time-career-beating-Tyson-Fury-crowning-moment-secret-silent-presence-gym.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//dailymail.com/sport/boxing/article-16352283/Fury-Eddie-Hearns-claims-dropped.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//dailymail.com/sport/boxing/article-16353215/Tyson-Fury-vs-Anthony-Joshua-VIP-hospitality-packages-available-just-99-ringside-seats-drop-13-000-3-000-FOUR-DAYS-Britains-biggest-boxing-fight.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//theguardian.com/sport/2026/dec/08/tyson-fury-anthony-joshua-heavyweight-boxing"
+   ],
+   "scores": {
+    "emotional_load": 1,
+    "explainability": 4,
+    "actionability": 1,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Tyson Fury and Anthony Joshua fight in Cardiff this weekend, with ticket prices falling sharply days before the bout.",
+   "assembly_score": 0.68
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "e129073a90417574",
+   "title": "Banksy honors Michael Caine with mural in London",
+   "beat": "culture",
+   "publisher_count": 2,
+   "publishers": [
+    "NBC News",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//dailymail.com/news/article-16352333/New-Banksy-appears-central-London-paying-tribute-Sir-Michael-Caine.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//nbcnews.com/pop-culture/pop-culture-news/banksy-sees-eyes-michael-caine-security-cameras-tribute-british-actor-rcna613454"
+   ],
+   "scores": {
+    "emotional_load": 1,
+    "explainability": 5,
+    "actionability": 1,
+    "conversational_currency": 2
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "Banksy has added a mural to London tied to the late actor Michael Caine.",
+   "assembly_score": 0.2
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "66181a81c012e950",
+   "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "Daily Beast",
+    "Fox News"
+   ],
+   "urls": [
+    "//foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money",
+    "//thedailybeast.com/kaitlan-collins-spots-troubling-detail-in-trumps-red-carpet-rant"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -0.06
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "eca4becaf7d55ef1",
+   "title": "NewJeans to return as duo after bruising battle with record label",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "BBC",
+    "Yonhap News"
+   ],
+   "urls": [
+    "//bbc.co.uk/news/articles/cmq5vpdw4ne9o?at_campaign=rss&at_medium=RSS",
+    "//en.yna.co.kr/view/AEN20261208005600315",
+    "//en.yna.co.kr/view/AEN20261208005651315"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -0.18
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "83b1c7b074456de5",
+   "title": "Australia police arrest accountant accused of spying for China",
+   "beat": "international",
+   "publisher_count": 3,
+   "publishers": [
+    "BBC",
+    "Al Jazeera",
+    "ABC Australia"
+   ],
+   "urls": [
+    "//abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+    "//abc.net.au/news/2026-12-08/northern-minerals-investors-with-china-links-face-court-action/107475358",
+    "//abc.net.au/news/2026-12-08/shen-yixin-alleged-spy-for-china/107475114",
+    "//aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+    "//bbc.co.uk/news/articles/c6qx5ln2prvno?at_campaign=rss&at_medium=RSS"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -0.88
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "49b91cff9a02409e",
+   "title": "A damning body of evidence, a ruling without precedent, yet City fight to the death | David Conn",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "The Guardian",
+    "Daily Mail"
+   ],
+   "urls": [
+    "//dailymail.com/sport/football/article-16351951/Man-City-winning-appeal-highly-unlikely-says-leading-lawyer-bombshell-958-page-document-details-claims-City-executives-lied-consistently-repeatedly.html?ito=1490&ns_campaign=1490&ns_mchannel=rss",
+    "//theguardian.com/football/2026/dec/08/defiant-manchester-city-defence-financial-charges-crown-prince-abu-dhabi"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -1.52
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "579a6c4ca21791a6",
+   "title": "Britain's sweeping social media ban for under-16s to begin in May 2027",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "Yahoo News",
+    "Deutsche Welle"
+   ],
+   "urls": [
+    "//dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-xml-mrss",
+    "//uk.news.yahoo.com/britains-sweeping-social-media-ban-223227417.html"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -1.55
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "47ff4a5877b0badc",
+   "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+   "beat": "national",
+   "publisher_count": 3,
+   "publishers": [
+    "NPR",
+    "The Guardian",
+    "Daily Beast"
+   ],
+   "urls": [
+    "//npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+    "//thedailybeast.com/donald-trump-disses-kennedy-family-at-kennedy-center-honors",
+    "//thedailybeast.com/trump-melts-down-over-kennedy-center-on-honors-red-carpet",
+    "//theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -1.72
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "029ed4442ef57240",
+   "title": "Trump Hijacks Grammy Winner\u2019s Tribute With Nobel Grievance",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "Daily Beast",
+    "Atlanta Black Star"
+   ],
+   "urls": [
+    "//atlantablackstar.com/2026/12/08/trump-interrupts-his-own-kennedy-center-tribute-to-insist-he-has-a-nobel-peace-prize",
+    "//thedailybeast.com/trump-hijacks-grammy-winners-tribute-with-nobel-grievance"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -2.05
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "a1b522ba570f6e01",
+   "title": "Cruz breaks with GOP colleagues, says lawmakers 'pounding the hell' out of Jensen Huang doing a 'lot of harm'",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "Fox News",
+    "Techmeme"
+   ],
+   "urls": [
+    "//foxnews.com/politics/cruz-breaks-gop-colleagues-says-lawmakers-pounding-hell-jensen-huang-doing-lot-harm",
+    "//techmeme.com/261208/p9"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -2.55
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "fc62cb2742f4d022",
+   "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "The Guardian",
+    "Techmeme"
+   ],
+   "urls": [
+    "//techmeme.com/261208/p6",
+    "//theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -3.13
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "5c1b95303b5091ba",
+   "title": "Chinese smugglers reroute AI chips through Europe",
+   "beat": "international",
+   "publisher_count": 2,
+   "publishers": [
+    "Financial Times",
+    "Techmeme"
+   ],
+   "urls": [
+    "//ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+    "//techmeme.com/261208/p5"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -3.8
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "70ae6ec8dd8565f2",
+   "title": "Charges against teens accused in subway attack of NYC chef upgraded to murder",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "Al Jazeera",
+    "NBC News"
+   ],
+   "urls": [
+    "//aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+    "//nbcnews.com/now/video/charges-against-teens-accused-in-subway-attack-of-nyc-chef-upgraded-to-murder-274829381585"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -4.01
+  },
+  {
+   "slot": "promoted",
+   "slot_label": "New",
+   "key": "54cf69e5f427ab30",
+   "title": "Charbonnet scores twice as Seahawks rout hapless Cowboys to tie for NFC wildcard spot",
+   "beat": "national",
+   "publisher_count": 2,
+   "publishers": [
+    "The Guardian",
+    "Fox News"
+   ],
+   "urls": [
+    "//foxnews.com/outkick-sports/dallas-cowboys-melt-down-costly-errors-seattle-primetime-loss-effectively-ends-season",
+    "//theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl"
+   ],
+   "scores": {
+    "emotional_load": 3,
+    "explainability": 3,
+    "actionability": 3,
+    "conversational_currency": 3
+   },
+   "politician_led": false,
+   "progress_coded": false,
+   "promotion_path": "corroborated",
+   "ledger_class": null,
+   "new_facts": [],
+   "line": "",
+   "assembly_score": -5.49
+  }
+ ],
+ "excluded_sample": [
+  {
+   "title": "Today in history: December 8 (copy)",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Tyson Fury dismisses Anthony Joshua threat with crushing knockout prediction",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Banksy sees the eyes of Michael Caine in security cameras in tribute to British actor",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Unicycles. Juggling. Owner of Charleston pizza spot shares origin story of its unique logo.",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Berkeley Girls are locked and loaded",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Ashley Ridge Girls have experienced squad",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Home for the holidays: Annual Christmas Tour of Homes supports student scholarships",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Park Circle bar owner hopes new food items will inspire regulars to stay for a full meal",
+   "why": "triage verdict NO"
+  },
+  {
+   "title": "Short books under 200 pages to finish that 2026 reading goal",
+   "why": "triage verdict NO"
+  }
+ ]
+}

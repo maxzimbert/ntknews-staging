@@ -1,0 +1,322 @@
+{
+ "344577be55a4064d": {
+  "id": "344577be55a4064d",
+  "class": "DEVELOPMENT",
+  "what_new": "Trump threatens to cut Ukraine military aid and pull US troops overseas if Congress fails to avert a government shutdown.",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "8ff3de57a8480ef7": {
+  "id": "8ff3de57a8480ef7",
+  "class": "DEVELOPMENT",
+  "what_new": "Thune leads Senate megadeal talks while House Republicans push a stripped-down stopgap bill before the Friday shutdown deadline.",
+  "unique": "Congressional process view: Senate megadeal versus House skinny stopgap.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "786e1ac9252ef4fb": {
+  "id": "786e1ac9252ef4fb",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "Opinion thesis: guarantee troop and federal worker pay during any shutdown.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "6ebd37ea9b5478af": {
+  "id": "6ebd37ea9b5478af",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "57c5480536769d8c": {
+  "id": "57c5480536769d8c",
+  "class": "DEVELOPMENT",
+  "what_new": "Pentagon is preparing to pull troops from Europe and halt Ukraine aid; deadline is 11 December.",
+  "unique": "Reports Pentagon preparations and the pressure-tactic rationale.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "5d9cfb0816e2d8c0": {
+  "id": "5d9cfb0816e2d8c0",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "e77353dec63d1517": {
+  "id": "e77353dec63d1517",
+  "class": "DEVELOPMENT",
+  "what_new": "Troop threat extends to Asia; Zelensky not invited to next week's US G20 and hosts a civil defence summit in Finland.",
+  "unique": "Liveblog links the Trump threat to Zelensky's G20 exclusion and Finland summit.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "19a789dac9e55fa8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "ebe35682e53cd74d": {
+  "id": "ebe35682e53cd74d",
+  "class": "DEVELOPMENT",
+  "what_new": "AfD's Siegmund won 41 votes in the first round, one short of the 42 needed; a second round follows.",
+  "unique": "Exact vote tally and threshold.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "8f76b29b161af5a0",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "89ba919a5d2b39ce": {
+  "id": "89ba919a5d2b39ce",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "Pre-result framing of opponents scrambling to block AfD.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "8f76b29b161af5a0",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "2c6fe732c23521a4": {
+  "id": "2c6fe732c23521a4",
+  "class": "DEVELOPMENT",
+  "what_new": "Protests outside Magdeburg parliament; a Die Linke MP shouted through a loudspeaker inside the chamber, and it was confiscated.",
+  "unique": "Live on-the-ground scene of protests and chamber disruption in Magdeburg.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "8f76b29b161af5a0",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "55a0e033f42bb653": {
+  "id": "55a0e033f42bb653",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "Dates the failed first round to Tuesday; frames it as a postwar first.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "8f76b29b161af5a0",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "f9ea711d97386cf0": {
+  "id": "f9ea711d97386cf0",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "8f76b29b161af5a0",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "91a875e44a68a5d3": {
+  "id": "91a875e44a68a5d3",
+  "class": "DEVELOPMENT",
+  "what_new": "Supreme Court is hearing an Arizona case testing states' power over mass voter roll purges and documentary proof-of-citizenship requirements for federal elections.",
+  "unique": "Frames the case as limits on state power over mass purges and registration.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "91a875e44a68a5d3",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "e73e598e5cad33d1": {
+  "id": "e73e598e5cad33d1",
+  "class": "INCREMENT",
+  "what_new": "",
+  "unique": "Ties the case to implications for the 2028 presidential election.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "91a875e44a68a5d3",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "1574d99031f8a4c7": {
+  "id": "1574d99031f8a4c7",
+  "class": "DEVELOPMENT",
+  "what_new": "Case named RNC v. Mi Familia Vota; also involves the 90-day quiet period for removing suspected noncitizens; expert warns of impact.",
+  "unique": "Names the case parties and the 90-day quiet period; relies on an unnamed expert's warning.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "91a875e44a68a5d3",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "aa2d2d71e25a3ff1": {
+  "id": "aa2d2d71e25a3ff1",
+  "class": "DEVELOPMENT",
+  "what_new": "Kiran Kaur, mother of Henry Nowak's killer, detained under immigration powers after early release; government confirms intent to deport her to India.",
+  "unique": "Government confirmation of intent to deport; her Indian nationality.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "aa2d2d71e25a3ff1",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "131157d786fa2d86": {
+  "id": "131157d786fa2d86",
+  "class": "DEVELOPMENT",
+  "what_new": "Kaur has applied for bail; served under a year of a three-year sentence for hiding son's murder weapon.",
+  "unique": "Bail application and sentence details: three years, under one year served.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "aa2d2d71e25a3ff1",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "2acba57e434f994c": {
+  "id": "2acba57e434f994c",
+  "class": "DEVELOPMENT",
+  "what_new": "Ukraine was not invited to the G20; Zelenskyy publicly criticized the decision, putting Trump's mediator role under scrutiny.",
+  "unique": "Frames Ukraine's G20 exclusion as a test of Trump's mediator status.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "ce032f614b993e16",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "ce032f614b993e16": {
+  "id": "ce032f614b993e16",
+  "class": "DEVELOPMENT",
+  "what_new": "Zelenskyy, speaking in London, said US pressure on Russia can stop the war and that Russia is at its weakest in years.",
+  "unique": "London setting; Zelenskyy's claim of Russian battlefield weakness.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "ce032f614b993e16",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "546ca1bc57329f09": {
+  "id": "546ca1bc57329f09",
+  "class": "DEVELOPMENT",
+  "what_new": "Democrats to vote Wednesday on several proposals capping committee chairs' tenure; passage uncertain and party divided.",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "546ca1bc57329f09",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "ff2471830597f4f9": {
+  "id": "ff2471830597f4f9",
+  "class": "DEVELOPMENT",
+  "what_new": "South Korea's ruling Democratic Party said it will introduce an impeachment motion against the chief justice Wednesday.",
+  "unique": "Yonhap wire report of the ruling party's announcement.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "546ca1bc57329f09",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "4a3f3216e62c66d0": {
+  "id": "4a3f3216e62c66d0",
+  "class": "DEVELOPMENT",
+  "what_new": "CENTCOM chief Adm. Brad Cooper ordered staff to list outcomes Trump would deem a victory; no clear exit plan, war in 10th month.",
+  "unique": "Leaked account of internal military frustration and exit-planning over the Iran war.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "e03f69fbf8bf2bd8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "aa24049f01a42bbf": {
+  "id": "aa24049f01a42bbf",
+  "class": "DEVELOPMENT",
+  "what_new": "Navy reports 14 suicides among carrier-deployed service members since the Iran war began, exceeding deaths from enemy fire.",
+  "unique": "Human-cost figure comparing suicides with combat deaths among carrier personnel.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "e03f69fbf8bf2bd8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "689fa8c58f1523cd": {
+  "id": "689fa8c58f1523cd",
+  "class": "DEVELOPMENT",
+  "what_new": "SpiceJet's auditor quit and flights were grounded; airline plans to raise 55 billion rupees ($593 million).",
+  "unique": "Economic fallout of the Iran war on Indian aviation.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "e03f69fbf8bf2bd8",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "21923bc1cc85a8ab": {
+  "id": "21923bc1cc85a8ab",
+  "class": "DEVELOPMENT",
+  "what_new": "White House memo directs federal agencies to encourage private-sector cybersecurity information-sharing with the government.",
+  "unique": "Reports existence of a White House memo on cyber information-sharing.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "21923bc1cc85a8ab",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "b657475ecba34bf3": {
+  "id": "b657475ecba34bf3",
+  "class": "DEVELOPMENT",
+  "what_new": "Simile is partnering with Gallup to develop simulated AI agent populations that map human behavior for corporate decision-making.",
+  "unique": "Semafor's report on the Simile-Gallup partnership, built on polling data.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "b657475ecba34bf3",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "d4faff61287458f5": {
+  "id": "d4faff61287458f5",
+  "class": "DEVELOPMENT",
+  "what_new": "Senate to vote on Merkley-Markey disapproval measure against Saudi nuclear deal; needs simple majority to advance.",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "d4faff61287458f5",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "8b89cdd61eb83e59": {
+  "id": "8b89cdd61eb83e59",
+  "class": "DEVELOPMENT",
+  "what_new": "Sens. Bennet and Curtis urge Trump administration to release billions in withheld weapons meant for Taiwan.",
+  "unique": "Bipartisan Senate pairing publicly pressing the administration over stalled Taiwan arms.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "8b89cdd61eb83e59",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "7280eb9ae32230fd": {
+  "id": "7280eb9ae32230fd",
+  "class": "DEVELOPMENT",
+  "what_new": "Brutal attack on Reko Diq copper and gold mining project in Pakistan threatens foreign investment, including from the US.",
+  "unique": "Frames the attack through Pakistan's pledge to protect investors and its pursuit of US investment.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "7280eb9ae32230fd",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "1b6f13ce39a6efda": {
+  "id": "1b6f13ce39a6efda",
+  "class": "DEVELOPMENT",
+  "what_new": "South African international footballer Thando Mngomeni, 43, found naked and stabbed to death in a Johannesburg street after failing to return home.",
+  "unique": "",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "1b6f13ce39a6efda",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "d6daf24644b1e946": {
+  "id": "d6daf24644b1e946",
+  "class": "DEVELOPMENT",
+  "what_new": "Austin-based Aalo Atomics plans to mass-produce nuclear power plants, hoping to begin within a few years.",
+  "unique": "Inside look at Aalo Atomics' factory-style nuclear plant production plans.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "d6daf24644b1e946",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ },
+ "76c79e51c95b1727": {
+  "id": "76c79e51c95b1727",
+  "class": "DEVELOPMENT",
+  "what_new": "Economists and demographers warn of U.S. population decline; Trump administration hails it as a win.",
+  "unique": "Contrast between expert warnings and White House celebration of population decline.",
+  "credits": [],
+  "contradicts": "",
+  "ledger_id": "76c79e51c95b1727",
+  "at": "2026-12-08T10:05:11.724443+00:00"
+ }
+}

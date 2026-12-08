@@ -1,0 +1,374 @@
+{
+  "generated_at": "2026-12-08T15:06:29.125799+00:00",
+  "date": "20261202",
+  "episodes": [
+    {
+      "id": "nx-s1-20261202-0300",
+      "hour": "03:00"
+    },
+    {
+      "id": "nx-s1-20261202-0400",
+      "hour": "04:00"
+    },
+    {
+      "id": "nx-s1-20261202-0500",
+      "hour": "05:00"
+    },
+    {
+      "id": "nx-s1-20261202-0600",
+      "hour": "06:00"
+    },
+    {
+      "id": "nx-s1-20261202-0700",
+      "hour": "07:00"
+    },
+    {
+      "id": "nx-s1-20261202-0800",
+      "hour": "08:00"
+    },
+    {
+      "id": "nx-s1-20261202-0900",
+      "hour": "09:00"
+    },
+    {
+      "id": "nx-s1-20261202-1000",
+      "hour": "10:00"
+    },
+    {
+      "id": "nx-s1-20261202-1100",
+      "hour": "11:00"
+    },
+    {
+      "id": "nx-s1-20261202-1200",
+      "hour": "12:00"
+    }
+  ],
+  "latest_hour": "12:00",
+  "latest_topics": [
+    "Jensen Huang returns to Capitol Hill over ties to a woman linked to Chinese intelligence",
+    "Congress weighs three bipartisan bills to further restrict chip exports to China",
+    "Supreme Court hears arguments on state bans of AR-15-style semi-automatic rifles",
+    "Israel says it is confronting extremist settler attacks in the West Bank after church arson",
+    "Pope Leo condemns recent attacks on churches in the occupied West Bank",
+    "Gadi Eisenkot expected to form new Israeli government and pledges crackdown on settler violence",
+    "UNESCO adds Jerusalem Ka'ak bread to its intangible cultural heritage list",
+    "CDC data shows women with ADHD are more often diagnosed late, in adulthood",
+    "CNN, MS Now, and Politico lawyers due in court over White House press access restrictions"
+  ],
+  "threads": [
+    {
+      "text": "Nvidia CEO Jensen Huang to answer questions publicly before Senate panel Thursday",
+      "hours": [
+        "03:00",
+        "04:00",
+        "05:00",
+        "07:00",
+        "08:00",
+        "10:00",
+        "12:00"
+      ],
+      "count": 7
+    },
+    {
+      "text": "Warren Buffett, Berkshire Hathaway chairman, dies at age 96",
+      "hours": [
+        "03:00",
+        "05:00",
+        "06:00",
+        "07:00",
+        "08:00",
+        "10:00"
+      ],
+      "count": 6
+    },
+    {
+      "text": "Southern California floods, mudslides, and water rescues leave one man dead in Los Angeles",
+      "hours": [
+        "05:00",
+        "06:00",
+        "08:00",
+        "10:00"
+      ],
+      "count": 4
+    },
+    {
+      "text": "NATO foreign ministers meet in Brussels on Russia's war in Ukraine; Rubio on Poland missile shootdowns",
+      "hours": [
+        "05:00",
+        "07:00",
+        "09:00"
+      ],
+      "count": 3
+    },
+    {
+      "text": "Supreme Court to hear arguments on constitutionality of Connecticut's assault weapons ban",
+      "hours": [
+        "06:00",
+        "08:00",
+        "12:00"
+      ],
+      "count": 3
+    },
+    {
+      "text": "Thousand Oaks, California flooding submerges cars; one person missing in Ventura County",
+      "hours": [
+        "03:00",
+        "06:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "UK summons top Russian diplomat after strike damages British ambassador's Kyiv residence",
+      "hours": [
+        "03:00",
+        "06:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "Tennessee officials agree to move Christa Pike out of prison infirmary after failed execution",
+      "hours": [
+        "04:00",
+        "07:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "Major League Baseball enters lockout after collective bargaining agreement with players union expires",
+      "hours": [
+        "05:00",
+        "09:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "Asian shares rise on semiconductor gains; European shares higher, Wall Street futures mixed",
+      "hours": [
+        "06:00",
+        "08:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "Orange County airport named for John Wayne reverts to original name after board vote",
+      "hours": [
+        "06:00",
+        "10:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "CNN, MSNow and Politico return to court to regain White House press access",
+      "hours": [
+        "09:00",
+        "12:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "Transportation Secretary Sean Duffy to testify before Senate Commerce Committee on November FAA ground stop",
+      "hours": [
+        "10:00",
+        "11:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "CDC data show nearly 8 percent of U.S. adults have received an ADHD diagnosis",
+      "hours": [
+        "10:00",
+        "12:00"
+      ],
+      "count": 2
+    },
+    {
+      "text": "Trump says Chuck Schumer deserves to remain Senate Democratic leader",
+      "hours": [
+        "03:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Michael Caine, Oscar-winning actor, dies at age 93",
+      "hours": [
+        "03:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Nvidia's top lawyer scheduled to testify before two House committees later today",
+      "hours": [
+        "04:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "House passes bipartisan Baja permitting reform bill speeding federal infrastructure and energy projects",
+      "hours": [
+        "04:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Lebanese government refers Hezbollah weapons case to special national security court, sparking protests",
+      "hours": [
+        "04:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "More than 70 detainees at Louisiana immigration center join hunger strike over asylum delays",
+      "hours": [
+        "04:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "European stock markets open little changed after mixed day in Asia",
+      "hours": [
+        "04:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Newtown resident Skylar Urbina says state assault weapons ban has saved lives",
+      "hours": [
+        "06:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Trump hosts Azerbaijan's President Ilham Aliyev at White House, signs strategic partnership charter",
+      "hours": [
+        "07:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Army postpones plan to resume helicopter training flights near Washington after 2025 mid-air collision",
+      "hours": [
+        "07:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "New Mexico begins constructing museum honoring Navajo code talkers of World War II in Farmington",
+      "hours": [
+        "07:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "House passes Epstein Files Transparency Act 2 by 419-4, allowing suits against Justice Department",
+      "hours": [
+        "08:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Pantone names Aqua Splash its 2027 Color of the Year, a departure from recent neutral picks",
+      "hours": [
+        "08:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "House passes bipartisan permitting reform bill to speed federal infrastructure and energy projects",
+      "hours": [
+        "09:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "China and North Korea's leaders agree on closer cooperation during Kim Jong-un's state visit",
+      "hours": [
+        "09:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Massive Western storm drenches Las Vegas area and dumps snow on Nevada mountains",
+      "hours": [
+        "09:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Crude oil prices rise and U.S. gasoline average inches up about a penny",
+      "hours": [
+        "10:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Iran's currency hits record low amid U.S. military blockade and high inflation",
+      "hours": [
+        "10:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "House passes bill letting states and Epstein victims sue government over withheld records",
+      "hours": [
+        "10:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "U.S. population likely to drop this year for first time in a century, Brookings study finds",
+      "hours": [
+        "11:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Vice President J.D. Vance tells Alabama audience GOP has lost ground on national health care",
+      "hours": [
+        "11:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Brazil concentrates police and monitoring efforts to curb Amazon forest fires amid drought",
+      "hours": [
+        "11:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "University of Idaho marching band to perform at U.S. Capitol Christmas tree lighting ceremony",
+      "hours": [
+        "11:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Congress weighs three bipartisan bills to further restrict chip exports to China",
+      "hours": [
+        "12:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Israel says it is confronting extremist settler attacks in the West Bank after church arson",
+      "hours": [
+        "12:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "Gadi Eisenkot expected to form new Israeli government and pledges crackdown on settler violence",
+      "hours": [
+        "12:00"
+      ],
+      "count": 1
+    },
+    {
+      "text": "UNESCO adds Jerusalem Ka'ak bread to its intangible cultural heritage list",
+      "hours": [
+        "12:00"
+      ],
+      "count": 1
+    }
+  ]
+}
